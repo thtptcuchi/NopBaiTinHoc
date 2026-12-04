@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cổng Nộp Bài Tập Tin Học</title>
+  <title>NTL-Cổng Nộp Bài Tập Tin Học</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-100 min-h-screen font-sans">
@@ -12,7 +12,7 @@
     <div class="bg-blue-600 text-white p-5 rounded-2xl shadow-md flex justify-between items-center mb-6">
       <div>
         <h1 class="text-2xl font-bold">CỔNG NỘP BÀI TẬP TIN HỌC</h1>
-        <p class="text-blue-100 text-sm">Học sinh nộp bài - Tự động lưu thẳng vào Google Drive của Thầy/Cô</p>
+        <p class="text-blue-100 text-sm">Học sinh nộp bài thực hành Tin học</p>
       </div>
       <button onclick="toggleMode()" id="modeBtn" class="bg-white text-blue-600 px-4 py-2 rounded-xl font-semibold shadow hover:bg-blue-50">
         Góc Giáo Viên
@@ -222,7 +222,7 @@
 
       const file = fileInput.files[0];
       btn.disabled = true;
-      btn.innerText = "Đang tải nộp bài cho thầy, bạn chờ tí nhé ...";
+      btn.innerText = "Đang tải file nộp bài cho thầy, bạn chờ tí nhé ...";
       statusMsg.innerText = "";
 
       const reader = new FileReader();
